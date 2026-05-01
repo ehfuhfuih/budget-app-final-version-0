@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>لوحة التحكم</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>إدارة الميزانية 💰</h2>
+
+  <div class="balance" id="balance"></div>
+
+  <input type="number" id="amount" placeholder="المبلغ">
+  <input type="text" id="reason" placeholder="سبب العملية">
+  <input type="date" id="date">
+
+  <button onclick="addIncome()">إضافة دخل 💵</button>
+  <button onclick="addExpense()">إضافة مصروف 🧾</button>
+
+  <ul id="list"></ul>
+
+  <button onclick="logout()">تسجيل خروج</button>
+  <button onclick="clearAllData()" style="background:#e74c3c;">
+    مسح كل البيانات 🗑️
+  </button>
+
+  <button onclick="endMonth()" style="background:#8e44ad;">
+    إنهاء الشهر 📊
+  </button>
+</div>
+
+<div class="totals">
+  <p id="totalIncome">إجمالي الدخل: 0</p>
+  <p id="totalExpense">إجمالي المصروفات: 0</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
